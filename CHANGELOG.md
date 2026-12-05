@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.17.0
+
+- O Analyst entrega modelos Mermaid preenchidos. O template demonstra a numeração de specs com uma árvore de pertencimento e a sequência de recusa de um número ocupado.
+
 ## 0.16.0
 
 - O Analyst demonstra a regra com um caso concreto, acompanha identidades e estados até a releitura e compara alternativas pelo efeito no mesmo caso. A lousa distingue comportamento observado, resultado esperado e limites de verificação.

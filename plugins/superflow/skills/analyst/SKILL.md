@@ -1,50 +1,39 @@
 ---
 name: analyst
-description: Use ao começar ou retomar a exploração de uma entrega, quando uma resposta do usuário ou nova pesquisa precisar ser integrada ao entendimento técnico e às decisões abertas.
+description: Investigue uma ideia, comportamento ou falha com o dono do produto. Modele as regras e suas consequências em diagramas, confronte o desenho com as fontes reais e mantenha a análise atualizada até a decisão.
 ---
 
-# Analyst vivo
+# Analyst
 
-Analyst é investigação e conversa persistente, não apenas a ação de produzir um relatório. Aplique o mesmo método no primeiro turno, nas respostas do usuário, nos retornos de pesquisadores e depois de compactação.
+Entregue ao leitor um modelo com o qual ele consiga **prever o que acontece**. Comece pela pergunta dele. Num pacote ativo, leia o PRD, o status e o Analyst já existente. Escreva no ANALYST.md do recorte. O [exemplo preenchido](../../assets/templates/ANALYST.md) mostra como uma investigação curta liga pergunta, diagramas, código e resultado observado. Escolha títulos que nomeiem o problema real.
 
-## Entrada e memória
+## Encontre a diferença que importa
 
-Leia PRD/status e o Analyst existente. Numa nova entrega ativa, mantenha um `ANALYST.md` por recorte coeso, com [esta anatomia](../../assets/templates/ANALYST.md). Índice, questões abertas e entendimento integrado ficam no topo. Componentes, dados e fluxos relacionados crescem como capítulos da mesma lousa, não como Analysts mestres/filhos por reflexo.
+Recupere a intenção e as decisões já aceitas. Escolha um caso em que duas interpretações produziriam consequências diferentes. Conte o que a pessoa faz, com quais objetos, o que encontra depois e qual parte ainda precisa ser explicada. Extraia a regra que permanece quando os valores do exemplo mudam.
 
-Uma ideia guardada para depois não autoriza investigação. Um plano já aprovado não precisa repetir Analyst. Correção avulsa delimitada pode usar análise curta sem criar um pacote novo.
+Em um sistema existente, siga a entrada usada de verdade. Localize a condição que decide, a identidade e o dado que atravessam cada fronteira, quem escreve e quem relê. Compare o comportamento encontrado com a promessa. Se já coincidem, mostre o caminho e conclua. Para uma falha, procure a primeira divergência. Quando duas causas explicarem o mesmo sintoma, identifique a menor observação autorizada que as separa.
 
-## Demonstre o comportamento
+Para uma ideia nova, desenhe a experiência pretendida e identifique no desenho quais relações são propostas. Faça ao usuário a pergunta de produto que as fontes deixam aberta. Registre sua resposta no modelo e nas consequências que ela altera.
 
-Abra com um caso que o dono do produto reconheça. Dê nomes aos participantes e valores aos dados que distinguem os resultados. Percorra a ação até o que a pessoa encontra ao voltar. Quando a mudança afeta várias entidades, mostre o antes e o depois de cada uma. Identifique o que o sistema faz hoje e o resultado pretendido.
+## Desenhe para responder
 
-Explique por que o resultado acontece. Siga o caminho efetivamente usado pelo consumidor até quem decide, grava e relê. Mostre qual identidade atravessa cada fronteira, onde a regra já funciona, onde se perde e como isso aparece no caso de abertura. Ancore as afirmações decisivas em fontes recuperáveis e identifique a revisão examinada. Escolha o desenho que esclarece a dúvida: tabela para estados, sequência para ordem temporal, relações para identidade. Uma explicação curta pode demonstrar uma regra simples.
+Uma análise material traz o diagrama Mermaid **preenchido no próprio documento**, junto da conclusão que ele sustenta. Escolha a linguagem visual pela pergunta:
 
-Compare as alternativas aplicando o mesmo caso a cada uma. Procure o contraexemplo que muda a recomendação. Quando a promessa depende de concorrência, percorra as ordens relevantes de gravação; quando depende de persistência, inclua a releitura; quando depende de composição, mostre o gesto e o estado visível. Delimite onde a demonstração deixa de valer e qual observação resolveria a incerteza. Diferencie resultado esperado por arquitetura, comportamento observado e decisão ainda proposta.
+- **Quem possui qual dado?** Use entidades e relações. Nomeie identidades, cardinalidades e o que é próprio, compartilhado ou copiado.
+- **Quando muda e quem pode mudar?** Use uma máquina de estados. Rotule a transição com o gesto ou evento e sua condição.
+- **Por que a ordem muda o resultado?** Use sequência com participantes reais, fronteira de gravação e os caminhos de sucesso, recusa ou concorrência que interferem na decisão.
+- **Por onde o caso passa?** Use fluxo ou árvore de decisão. Nomeie a condição de cada bifurcação e o resultado que o usuário percebe.
 
-Antes de encerrar, releia como quem vai julgar a proposta. O leitor consegue prever o resultado do caso, explicar o mecanismo, reconhecer uma alternativa que falha e dizer qual evidência mudaria a conclusão? Complete o elo ausente na própria análise. Ao retomar, preserve a demonstração e atualize os trechos atingidos pela nova decisão.
+Se duas perguntas exigirem vistas diferentes, desenhe ambas e mantenha os mesmos nomes entre elas. Use uma tabela quando valores antes e depois forem decisivos. Leia o desenho de volta com os dados do caso: cada seta precisa corresponder a uma relação, ação ou transição sustentada pela fonte. Identifique proposta e mecanismo vigente na legenda ou no título. Para uma resposta pontual resolvida por um dado, responda diretamente.
 
-## Investigue a pergunta que muda a decisão
+## Confronte o desenho
 
-**Ideia em formação.** Descubra quem enfrenta a dificuldade, o que tenta fazer hoje e o que passaria a conseguir. Extraia do exemplo a regra que permanece quando os valores mudam. Se houver duas interpretações plausíveis, construa o menor caso em que elas produzem resultados diferentes. Mostre a consequência e peça ao dono do produto somente a escolha que lhe pertence.
+Aplique a interpretação concorrente ao mesmo caso e mostre onde seu resultado diverge. Selecione os limites relevantes à promessa: cancelamento, dado antigo, reabertura, ação em lote ou duas gravações em ordem inversa, por exemplo. Pare quando puder explicar o efeito. Para UI, reconcilie gesto, dados disponíveis, componente específico, estado e mensagem. Antes de recomendar uma nova capacidade, examine o contrato existente, quem já o consome e o efeito de estendê-lo.
 
-**Sistema existente.** Comece pela entrada real. Siga a identidade, a forma do dado recebido e a condição que decide o resultado até o consumidor. Confira se o sistema já cumpre a promessa. Se cumpre, indique onde e encerre. Quando faltar uma capacidade, localize o primeiro responsável capaz de expressar a regra. Identifique o que pode ser configurado ou estendido e quem mais depende desse contrato. Em interface, ligue o dado ao componente, ao gesto, à mensagem e ao estado que a pessoa encontra.
+Aproxime cada afirmação decisiva da sua fonte: símbolo e revisão para código mutável, decisão para intenção, ação e resultado para observação. Quando a evidência só permitir uma dedução, diga qual parte ainda carece de observação. Uma investigação pode terminar em causa desconhecida com a informação exata que falta.
 
-**Falha de causa incerta.** Registre o sintoma observado e procure o primeiro ponto em que o resultado diverge do contrato. Se duas causas explicarem o mesmo sintoma, diga qual observação as distingue. Faça a menor verificação autorizada que responda à dúvida. Com evidência insuficiente, deixe a causa em aberto e delimite o que ainda é possível decidir.
+## Deixe a decisão utilizável
 
-## Transforme a investigação em uma decisão utilizável
+Abra o documento com a conclusão em linguagem do domínio. Entregue as razões, o desenho e o caso que permitiria refutá-la. Se houver escolha humana, apresente as consequências concretas, sua recomendação e a pergunta também no chat. Quando a decisão estiver tomada, deixe para Build a obrigação de produto, seu responsável, o contrato afetado, os consumidores e o comportamento de aceite.
 
-Escreva uma conclusão que conecte a necessidade da pessoa, a obrigação do sistema e a consequência da escolha. Se uma descoberta no dado inviabilizar uma interação, revise a proposta inteira que dependia dele. Registre o motivo de abandonar uma hipótese quando ele evitar que a próxima pessoa repita a investigação.
-
-Para Build, deixe explícitos a regra acordada, os responsáveis, o contrato entre eles, os consumidores afetados e o comportamento que permitirá aceitar a entrega. Resolva o que as fontes alcançam. Uma decisão de produto fica aberta com alternativas e recomendação; uma incerteza técnica fica com a evidência que falta e seu impacto. O Build consolida a SPEC e o Plan organiza a execução.
-
-Em uma entrega ativa, persista os achados e as mudanças de entendimento antes de responder. No chat, dê a conclusão em linguagem do domínio, a decisão humana que realmente falta e o próximo passo autorizado. Perguntas materiais precisam chegar à conversa.
-
-## Research e integração
-
-Use pesquisadores somente quando houver benefício e capacidade real; um escritor integra seus resultados na lousa. Research separado é opcional: preserve inventário, experimento caro ou evidência extensa com fonte/revisão/método/limites. Essa fotografia não vira outro contrato vivo a atualizar a cada edição. Pesquisa curta pode ser destilada diretamente no Analyst com paths/símbolos recuperáveis.
-
-Uma decisão aceita que muda a promessa atualiza PRD. Uma alteração arquitetural aceita após Build reconcilia a região da SPEC; uma proposta nova ainda em debate não a revoga. Mudou sequência em execução: reconciliar PLAN e ruling pertinente. Status recebe mudança de autorização, direção ou handoff, não cópias de toda a análise.
-
-## Saída
-
-Quando a análise estiver madura, apresente o desenho e eventuais limites. Havendo autorização para consolidar, Build passa as decisões a limpo na SPEC. Não avance automaticamente para Build/Plan/código se o pedido era debater. Nenhum teto de linhas justifica omitir uma decisão material.
+Na lousa viva, use “Entendimento integrado atual” para a conclusão e “Decisões abertas” para a escolha pendente. O QG também reconhece “Leitura de retomada” e “Índice da análise”. Atualize o texto **e seus diagramas** após pesquisa ou decisão, antes de responder. Preserve uma razão superada quando ela explicar por que um caminho foi abandonado. A mudança de promessa pertence ao PRD; a arquitetura aceita depois de Build atualiza a SPEC; a sequência já em execução é reconciliada no PLAN. Prossiga para a próxima fase somente com a autorização correspondente.

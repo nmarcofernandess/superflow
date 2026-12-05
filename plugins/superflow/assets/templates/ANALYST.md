@@ -1,37 +1,45 @@
-# ANALYST — tema da entrega
+# Qual número uma spec recebe depois que a anterior foi arquivada?
 
-Este é um ponto de partida para uma lousa viva. Substitua orientações por conteúdo real; não mantenha seções vazias por obrigação.
-
-## O caso que decide a regra
-
-Mostre quem age, sobre qual objeto e com quais valores. Acompanhe o resultado atual e o esperado até a próxima leitura. Exemplo de granularidade: uma proposta comercial registra duas unidades a R$ 15. O preço de catálogo passa a R$ 20. Se o usuário duplicar a proposta duas vezes e atualizar o preço em apenas uma cópia, quais quantidades e preços ele reencontra nas três? Use um caso do domínio em análise e declare de onde vem o comportamento esperado.
-
-## Leitura de retomada
-
-Identifique o resultado do PRD, o assunto que estamos discutindo, a última conclusão e a próxima ação autorizada. Não duplique o cursor de implementação.
-
-## Índice da análise
-
-Liste links para os capítulos existentes e sua situação: em exploração, decidido, depende de decisão ou descartado. Novos assuntos crescem aqui sem criar outro documento automaticamente.
-
-## Decisões abertas
-
-Para cada questão real: por que importa, quem decide, alternativas, recomendação e qual trabalho pode continuar sem ela. Uma pergunta dirigida ao usuário precisa aparecer também no chat. Se não há decisão humana pendente, diga isso.
+<!-- Exemplo preenchido do próprio Superflow. Ao escrever outra análise, substitua título, caso, diagramas, fontes e conclusão pelos do assunto. Os títulos de retomada são lidos pelo QG. -->
 
 ## Entendimento integrado atual
 
-Explique qual regra produz o resultado do caso, quem a decide e como o dado chega a quem o usa. Se o sistema já atende ao pedido, mostre o caminho vigente e conclua aqui. Se houver uma falha ainda sem causa determinada, registre a observação que separa as hipóteses. O leitor não precisa somar versões abandonadas para entender a proposta vigente.
+Uma equipe tem a spec 007 aberta, a 012 arquivada e uma minispec 900 dentro de uma entrega antiga. Ao criar a próxima entrega com o nome alpha, espera encontrar **013-alpha** no disco e no cadastro. Esse número conta a história das entregas do projeto. Arquivar conserva o lugar da 012 nessa história. A numeração interna de uma entrega pertence a outro conjunto.
 
-## Assuntos da análise
+### Quais pastas entram na conta?
 
-Siga o caso até o responsável por cada mudança de estado. Mostre as identidades, o ponto exato da divergência e o que acontece ao aplicar a alternativa recomendada e a descartada. Indique o limite da demonstração e a menor observação que falta. Crie apenas os capítulos úteis. Em cada um, registre realidade observada e fonte/revisão, problema/invariante, alternativas, proposta, decisão ou pendência e interfaces com os demais capítulos.
+```mermaid
+flowchart TD
+    R["specs/"] --> A["007-antiga"]
+    R --> H["archived/ · contêiner"]
+    H --> B["012-arquivada"]
+    R --> S["sem-numero/ · spec com status.md"]
+    S --> C["900-interna · minispec"]
+    A --> N["Números ocupados do projeto: 007 e 012"]
+    B --> N
+    N --> D["Próximo número automático: 013"]
+```
 
-Para componentes, não apenas cite um pattern: identifique composição atual, o que falta, opções de reuso/extensão/criação, estado e eventos, consumidores atingidos e o que precisa ser mostrado ou provado. Para lifecycle, percorra criação, uso, edição, cancelamento, falha, retomada e encerramento pertinentes.
+A distinção que muda o resultado é entre **um contêiner de entregas** e **uma entrega que contém trabalho interno**. Uma busca só na raiz perderia a 012 e sugeriria 008. Uma busca recursiva por qualquer prefixo encontraria a 900 e sugeriria 901. O comando examina as pastas de primeiro nível e os filhos imediatos de contêineres sem cadastro próprio. Ao reconhecer uma spec pelo prefixo ou pelo seu status, encerra aquele ramo. [Implementação de spec_numbers](../../scripts/superflow.py)
 
-## O que a decisão entrega
+### O que acontece quando alguém pede o número antigo?
 
-Quando houver passagem para Build, identifique o comportamento acordado, o contrato que muda, os consumidores que precisam acompanhá-lo e a observação que demonstra o resultado. Diga até onde a conclusão vale.
+```mermaid
+sequenceDiagram
+    actor Pessoa
+    participant CLI as Comando new
+    participant Disco as Diretório de specs
+    Pessoa->>CLI: Criar 012-gamma
+    CLI->>Disco: Consultar números ocupados
+    Disco-->>CLI: 012 pertence a archived/012-arquivada
+    CLI-->>Pessoa: Número já usado, com a pasta que o ocupa
+    Note over CLI,Disco: A recusa ocorre antes de criar a pasta de destino.
+```
 
-## Decisões substituídas e razões úteis
+A regra se aplica quando o projeto habilita numbered_specs e o pedido é de primeiro nível. Pedir explicitamente um número livre conserva esse número. Criar uma filha, como 020-beta/filha, conserva seu caminho. Quem produz essa diferença é create_spec no comando de criação. O QG recebe o ID já decidido.
 
-Conserve o que impede rediscussão acidental. Identifique o que foi substituído; histórico completo fica no Git. Pesquisa externa retida é evidência datada, não uma segunda verdade de produto.
+## Decisões abertas
+
+O comportamento pedido já existe. O teste do comando cria 013-alpha, confere o ID em status.md, tenta reutilizar 012 e verifica que a pasta recusada ficou ausente. Ele também cria uma filha dentro de 020-beta. O cenário exercita chamadas sucessivas; a disputa entre duas criações simultâneas exigiria outra observação. [Caso exercitado no CLI](../../scripts/test_commands.py)
+
+<!-- Em uma investigação longa, use “Leitura de retomada” e “Índice da análise” quando ajudarem a navegar. Para uma escolha pendente, mostre o caso que separa as opções, a recomendação e quem decide. -->
