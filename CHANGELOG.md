@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.16.0
+
+- O Analyst demonstra a regra com um caso concreto, acompanha identidades e estados até a releitura e compara alternativas pelo efeito no mesmo caso. A lousa distingue comportamento observado, resultado esperado e limites de verificação.
+
 ## 0.15.0
 
 - `new` numera specs de primeiro nível quando o projeto declara `"numbered_specs": true` em `.superflow/config.json`: próximo número de três dígitos, contando contêineres como `archived/`; número já usado é recusado; minispecs aninhadas ficam sem número.

@@ -13,17 +13,31 @@ Leia PRD/status e o Analyst existente. Numa nova entrega ativa, mantenha um `ANA
 
 Uma ideia guardada para depois não autoriza investigação. Um plano já aprovado não precisa repetir Analyst. Correção avulsa delimitada pode usar análise curta sem criar um pacote novo.
 
-## Ciclo de trabalho
+## Demonstre o comportamento
 
-1. Explicite a promessa conhecida e a dúvida que poderia alterar a solução. Diferencie fato, inferência, proposta e decisão aceita.
-2. Leia código, interfaces, dados, patterns e fontes externas pertinentes. Investigue antes de devolver ao usuário algo resolvível pelas fontes.
-3. Examine integrações, negativos, lifecycle e consumidores. Para componentes, compare composição/reuso/extensão/criação e declare estado, props, gestos e limites. “Usar patterns” não substitui a análise do encaixe.
-4. Apresente alternativas reais, consequências e recomendação quando existir escolha material. Não fabrique duas opções ou uma pergunta para preencher rito.
-5. Integre respostas e pesquisas no entendimento atual. Atualize as seções atingidas e as decisões abertas; alternativas vencidas permanecem apenas com razões úteis, identificadas como substituídas.
-6. Persista os achados relevantes **antes de responder**. Não prometa anotá-los depois. O arquivo registra razões e evidências auditáveis, não uma transcrição de raciocínio interno privado.
-7. No chat, informe: o que ficou claro; a pergunta/recomendação que depende do usuário, ou que nenhuma decisão humana falta; e a próxima ação autorizada. Pergunta material no arquivo não equivale a pergunta comunicada.
+Abra com um caso que o dono do produto reconheça. Dê nomes aos participantes e valores aos dados que distinguem os resultados. Percorra a ação até o que a pessoa encontra ao voltar. Quando a mudança afeta várias entidades, mostre o antes e o depois de cada uma. Identifique o que o sistema faz hoje e o resultado pretendido.
 
-O usuário decide políticas de produto e escolhas reservadas a ele. A IA resolve detalhes técnicos dentro dos critérios aceitos. Não transforme autorização de investigar em autorização de implementar.
+Explique por que o resultado acontece. Siga o caminho efetivamente usado pelo consumidor até quem decide, grava e relê. Mostre qual identidade atravessa cada fronteira, onde a regra já funciona, onde se perde e como isso aparece no caso de abertura. Ancore as afirmações decisivas em fontes recuperáveis e identifique a revisão examinada. Escolha o desenho que esclarece a dúvida: tabela para estados, sequência para ordem temporal, relações para identidade. Uma explicação curta pode demonstrar uma regra simples.
+
+Compare as alternativas aplicando o mesmo caso a cada uma. Procure o contraexemplo que muda a recomendação. Quando a promessa depende de concorrência, percorra as ordens relevantes de gravação; quando depende de persistência, inclua a releitura; quando depende de composição, mostre o gesto e o estado visível. Delimite onde a demonstração deixa de valer e qual observação resolveria a incerteza. Diferencie resultado esperado por arquitetura, comportamento observado e decisão ainda proposta.
+
+Antes de encerrar, releia como quem vai julgar a proposta. O leitor consegue prever o resultado do caso, explicar o mecanismo, reconhecer uma alternativa que falha e dizer qual evidência mudaria a conclusão? Complete o elo ausente na própria análise. Ao retomar, preserve a demonstração e atualize os trechos atingidos pela nova decisão.
+
+## Investigue a pergunta que muda a decisão
+
+**Ideia em formação.** Descubra quem enfrenta a dificuldade, o que tenta fazer hoje e o que passaria a conseguir. Extraia do exemplo a regra que permanece quando os valores mudam. Se houver duas interpretações plausíveis, construa o menor caso em que elas produzem resultados diferentes. Mostre a consequência e peça ao dono do produto somente a escolha que lhe pertence.
+
+**Sistema existente.** Comece pela entrada real. Siga a identidade, a forma do dado recebido e a condição que decide o resultado até o consumidor. Confira se o sistema já cumpre a promessa. Se cumpre, indique onde e encerre. Quando faltar uma capacidade, localize o primeiro responsável capaz de expressar a regra. Identifique o que pode ser configurado ou estendido e quem mais depende desse contrato. Em interface, ligue o dado ao componente, ao gesto, à mensagem e ao estado que a pessoa encontra.
+
+**Falha de causa incerta.** Registre o sintoma observado e procure o primeiro ponto em que o resultado diverge do contrato. Se duas causas explicarem o mesmo sintoma, diga qual observação as distingue. Faça a menor verificação autorizada que responda à dúvida. Com evidência insuficiente, deixe a causa em aberto e delimite o que ainda é possível decidir.
+
+## Transforme a investigação em uma decisão utilizável
+
+Escreva uma conclusão que conecte a necessidade da pessoa, a obrigação do sistema e a consequência da escolha. Se uma descoberta no dado inviabilizar uma interação, revise a proposta inteira que dependia dele. Registre o motivo de abandonar uma hipótese quando ele evitar que a próxima pessoa repita a investigação.
+
+Para Build, deixe explícitos a regra acordada, os responsáveis, o contrato entre eles, os consumidores afetados e o comportamento que permitirá aceitar a entrega. Resolva o que as fontes alcançam. Uma decisão de produto fica aberta com alternativas e recomendação; uma incerteza técnica fica com a evidência que falta e seu impacto. O Build consolida a SPEC e o Plan organiza a execução.
+
+Em uma entrega ativa, persista os achados e as mudanças de entendimento antes de responder. No chat, dê a conclusão em linguagem do domínio, a decisão humana que realmente falta e o próximo passo autorizado. Perguntas materiais precisam chegar à conversa.
 
 ## Research e integração
 
