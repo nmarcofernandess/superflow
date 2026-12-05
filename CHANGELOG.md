@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.18.0
+
+- O template passa a ser neutro. A skill deriva as regras, as entidades e os diagramas da investigação concreta.
+
 ## 0.17.0
 
 - O Analyst entrega modelos Mermaid preenchidos. O template demonstra a numeração de specs com uma árvore de pertencimento e a sequência de recusa de um número ocupado.
