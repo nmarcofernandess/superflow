@@ -29,4 +29,4 @@ Uma pergunta material deve chegar ao usuário com recomendação. Persistir arqu
 
 Para encaminhamentos entre frentes, use [orquestrar](../orquestrar/SKILL.md). Ela não é scheduler de tasks. Não crie lane lateral por reflexo; uma transferência identifica sucessor editorial, fontes integradas e próximo movimento, não apenas remoção de worktree.
 
-Preserve a [fronteira do pacote](../../assets/references/state-contract.md#fronteira-do-pacote-da-spec). O consumidor continua dono de testes, proofs, CI e ship. As receitas em `../../assets/playbooks/` são capture, feature, retomar, reconciliar e fechar.
+Preserve a [fronteira do pacote](../../assets/references/state-contract.md#fronteira-do-pacote-da-spec). O consumidor continua dono de testes, proofs, CI e ship. Antes de executar uma etapa, leia as orientações que o projeto declara para agentes, como `AGENTS.md` ou o guia que ele aponta, e siga-as no que tocar a etapa: o Superflow não sabe como cada projeto testa, revisa e integra. Não copie essas orientações para os artefatos da spec, porque elas mudam no projeto. As receitas em `../../assets/playbooks/` são capture, feature, retomar, reconciliar e fechar.
