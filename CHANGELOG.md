@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.19.0
+
+- Antes de executar uma etapa, a skill lê as orientações que o projeto declara para agentes (como `AGENTS.md`) e as segue no que tocar a etapa, sem copiá-las para os artefatos da spec.
+
 ## 0.18.0
 
 - O template passa a ser neutro. A skill deriva as regras, as entidades e os diagramas da investigação concreta.
