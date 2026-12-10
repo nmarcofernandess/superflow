@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.20.0
+
+- O Analyst incorpora pesquisa arquitetural aprofundada e a aciona pela pergunta, sem plugin externo nem um segundo relatório obrigatório. A síntese fica no Analyst e a proposta passa pela revisão declarada no projeto.
+
 ## 0.19.0
 
 - Antes de executar uma etapa, a skill lê as orientações que o projeto declara para agentes (como `AGENTS.md`) e as segue no que tocar a etapa, sem copiá-las para os artefatos da spec.

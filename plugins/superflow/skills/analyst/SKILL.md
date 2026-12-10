@@ -19,6 +19,16 @@ Parta do caminho que o consumidor efetivamente usa. Identifique o dono de cada d
 
 A implementação demonstra o que existe. A fonte de produto determina o que deveria acontecer. Uma hipótese conserva esse estatuto até que uma observação consiga distingui-la das explicações concorrentes. Registre revisão, símbolo ou evidência recuperável junto à afirmação que depende deles. Se o comportamento pedido já estiver atendido, demonstre o caminho e encerre a questão.
 
+## Escolher a profundidade da pesquisa
+
+Use a [pesquisa arquitetural aprofundada](references/pesquisa-arquitetural.md)
+quando recomendar uma solução depender de esclarecer como uma arquitetura
+existente funciona, cruzar contratos de mais de um dono ou distinguir
+hipóteses sobre uma lacuna ainda sem prova. Acione-a no próprio Analyst,
+sem esperar o usuário pedir uma skill e sem depender de outro plugin.
+Uma consulta factual ou mudança com contrato e dono já demonstrados
+segue pela verificação focal, sem relatório paralelo.
+
 ## Modelar visualmente
 
 Inclua diagramas Mermaid preenchidos no próprio Analyst para tornar inspecionável a estrutura que sustenta a conclusão. Escolha a notação conforme a propriedade investigada. Relações mostram identidade e cardinalidade; estados mostram condições e transições; sequências mostram responsabilidade e ordem; fluxos mostram decisões e suas consequências. A complexidade do domínio determina quantas vistas são necessárias.
