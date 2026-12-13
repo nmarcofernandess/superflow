@@ -18,8 +18,8 @@ Relações guardam contexto, sem controlar execução; o plano com tasks pendent
     execução aprovada -> PLAN + ledger -> retomar sem reiniciar design
 
 A entrega ativa segue o lifecycle acima com profundidade proporcional. Uma
-correção avulsa delimitada fora desse fluxo pode executar diretamente com
-a autorização e verificação adequadas. Uma entrega não vira done só
+correção avulsa delimitada fora desse fluxo segue a receita ticket, com a
+autorização e verificação adequadas. Uma entrega não vira done só
 porque há prosa, arquivo arquivado ou mensagem de sucesso.
 
 ## Skills
@@ -46,6 +46,7 @@ porque há prosa, arquivo arquivado ou mensagem de sucesso.
 | [retomar](assets/playbooks/retomar.md) | é preciso continuar trabalho existente | próxima ação baseada em fontes atuais |
 | [fechar](assets/playbooks/fechar.md) | a entrega pede aceite | aceite próprio conferido ou trabalho restante explícito |
 | [reconciliar](assets/playbooks/reconciliar.md) | cadastro e realidade divergem | fonte e projeção coerentes |
+| [ticket](assets/playbooks/ticket.md) | uma pendência delimitada e decidida precisa chegar ao fim sem pasta de spec | Entrega cumprida com recibos, ou falha com a menor decisão que destrava |
 
 Este README é o índice único das receitas; não há README paralelo na pasta de
 playbooks.
@@ -61,6 +62,7 @@ playbooks.
 | [PRD](assets/templates/PRD.md) | Ao criar ou amadurecer PRD. |
 | [status](assets/templates/status.md) | Como exemplo de cadastro manual. New emite status programaticamente. |
 | [SPEC](assets/templates/SPEC.md) | Quando arquitetura precisa ficar explícita. |
+| [TICKET](assets/templates/TICKET.md) | Ao escrever um ticket no quadro do projeto. |
 | [plan legado](assets/templates/plan.json) | Pacotes antigos; novos planos usam writing-plans. |
 
 ## Uso da CLI

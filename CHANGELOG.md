@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.21.0
+
+- Nova receita ticket para pendências delimitadas que precisam chegar ao fim sem pasta de spec. O ticket vive no quadro que o projeto declara, resume PRD, Analyst, status, plano e proof, e separa Critérios de aceite, Definition of Done e Entrega (`shipar`, `devolver` ou `investigar`). Quem orquestra manda o ticket, nunca um passo, e o resultado é sucesso com recibos ou falha com a menor decisão que destrava.
+- O bloco `## Execução` do status aceita `- Entrega:`, escolhida junto com o Método e validada pela CLI.
+
 ## 0.20.0
 
 - O Analyst incorpora pesquisa arquitetural aprofundada e a aciona pela pergunta, sem plugin externo nem um segundo relatório obrigatório. A síntese fica no Analyst e a proposta passa pela revisão declarada no projeto.

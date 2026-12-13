@@ -6,4 +6,4 @@
 4. Use `superflow:plan` para chamar writing-plans e gravar PLAN.md nativo no pacote. Registre método de execução. Não criar plan.json espelho nem repetir design aprovado.
 5. Confira os artefatos por `check spec`; os diagnósticos não são autorização. Execute até o limite concedido, seguindo ordem textual e ledger. Sem subagents disponíveis, não alegar SDD.
 6. Use a revisão do método escolhido e as provas/ship do projeto. Corrija causa focal antes de repetição ampla; não rodar toda suíte duas vezes apenas para rebatizar uma de preflight.
-7. Siga fechar.md. Uma correção avulsa delimitada fora de nova spec pode continuar pelo aceite autorizado sem criar este pacote inteiro.
+7. Siga fechar.md. Uma correção avulsa delimitada fora de nova spec segue [ticket](ticket.md), sem criar este pacote inteiro.

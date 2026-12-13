@@ -1,6 +1,6 @@
 {
   "name": "@superflow/runtime",
-  "version": "0.20.0",
+  "version": "0.21.0",
   "description": "Portable status-first runtime for Superflow spec creation, diagnostics and QG projection.",
   "private": true,
   "license": "MIT",
@@ -13,6 +13,7 @@
     "plugins/superflow/assets/playbooks/retomar.md",
     "plugins/superflow/assets/playbooks/fechar.md",
     "plugins/superflow/assets/playbooks/reconciliar.md",
+    "plugins/superflow/assets/playbooks/ticket.md",
     "plugins/superflow/assets/references/state-contract.md",
     "plugins/superflow/assets/references/execution-contract.md",
     "plugins/superflow/assets/references/commands-contract.md",
@@ -20,6 +21,7 @@
     "plugins/superflow/assets/templates/status.md",
     "plugins/superflow/assets/templates/SPEC.md",
     "plugins/superflow/assets/templates/ANALYST.md",
+    "plugins/superflow/assets/templates/TICKET.md",
     "plugins/superflow/assets/templates/plan.json",
     "plugins/superflow/scripts/superflow.py",
     "plugins/superflow/scripts/superflow_model.py",

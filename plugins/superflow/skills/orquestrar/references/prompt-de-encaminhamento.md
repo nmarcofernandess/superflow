@@ -1,5 +1,7 @@
 # Compor um encaminhamento completo
 
+Uma pendência delimitada que cabe numa sessão vai como ticket ([receita](../../../assets/playbooks/ticket.md)): o encaminhamento é o link do ticket e a ordem "siga o ticket", nunca um passo avulso. Os itens abaixo servem às unidades maiores e ao preenchimento do próprio ticket.
+
 Preencher esta estrutura com conteúdo real antes de mostrá-la como pronta. O modelo abaixo não é um prompt pronto. Remover os títulos que não se aplicam, sem omitir contexto necessário.
 
 1. **Papel e capacidade do destinatário:** planejador documental, revisor ou executor; ambiente/ferramentas realmente disponíveis. GPT online não executa validações locais.
@@ -10,7 +12,7 @@ Preencher esta estrutura com conteúdo real antes de mostrá-la como pronta. O m
 6. **Dependências:** entradas disponíveis, esperadas e trabalho que pode avançar sem elas.
 7. **Trabalho esperado:** revisão, descoberta, SPEC/plano ou implementação. Para plano mecânico quando pedido: arquivos/símbolos, comportamento, teste discriminante e dados/oráculo, alteração proposta, comando focal real, resultado esperado e término. Não fabricar APIs nem prova executada.
 8. **Decisões:** preservar as ratificadas; para as realmente abertas, apresentar cenário, recomendação fundamentada, consequências e receptor da resposta. Oferecer HTML didático se facilitar a decisão. Não votar pelo operador.
-9. **Entrega:** caminhos canônicos, completude esperada, como relatar achados/residuais e próxima ação. Se houver lacuna inseparável, entregar o prompt específico que a resolve.
+9. **Entrega:** o que fazer com o pronto (`shipar`, `devolver` ou `investigar`), separado do critério de pronto; caminhos canônicos, completude esperada, como relatar achados/residuais e próxima ação. Se houver lacuna inseparável, entregar o prompt específico que a resolve.
 10. **Parada:** condição objetiva. Não mudar de planejamento para execução, publicação ou merge por inferência.
 
 ## Exemplo de próximo passo quando falta arquitetura

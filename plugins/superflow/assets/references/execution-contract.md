@@ -20,10 +20,11 @@ No corpo de status.md:
 ## Execução
 - Plano: specs/minha-entrega/PLAN.md
 - Método: sdd
+- Entrega: shipar
 - Registro: .superpowers/sdd/PLAN/progress.md
 ```
 
-São exemplos de caminhos, não instrução para inventá-los. Use o resolvedor nativo sdd-workspace para obter a identidade real. Métodos aceitos: sdd/inline. Campos não preenchidos não devem virar placeholders publicados. O caminho Plano identifica PLAN.md ou plan.json dentro do pacote.
+São exemplos de caminhos, não instrução para inventá-los. Use o resolvedor nativo sdd-workspace para obter a identidade real. Métodos aceitos: sdd/inline. Entrega diz o que fazer com o pronto e é escolhida junto com o Método: `shipar` integra no destino declarado pelo projeto, `devolver` entrega o artefato no local nomeado sem integrar, `investigar` responde com evidência sem alterar o sistema. Definition of Done cumprido com a Entrega pendente não encerra a execução. Campos não preenchidos não devem virar placeholders publicados. O caminho Plano identifica PLAN.md ou plan.json dentro do pacote.
 
 Com apenas um formato convencional, a seleção é inequívoca. Com ambos, Plano é obrigatório para distinguir ativo de histórico. Não há migração automática, conversão bidirecional ou escolha por mtime. JSON legado conserva cinco campos por task: id, task, status, depends_on, acceptance. Estado legado é autoral; não é evidência de revisão nativa.
 

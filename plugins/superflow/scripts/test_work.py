@@ -92,6 +92,12 @@ class WorkTests(unittest.TestCase):
         self.assertEqual(refs['method'], 'inline')
         self.assertEqual(refs['ledger'], 'specs/demo/execution/run1/progress.md')
 
+    def test_delivery_is_read_and_validated(self):
+        refs = execution_references('## Execução\n- Método: inline\n- Entrega: shipar\n')
+        self.assertEqual(refs['delivery'], 'shipar')
+        with self.assertRaises(WorkError):
+            execution_references('## Execução\n- Entrega: pronto\n')
+
     def test_duplicate_execution_fields_fail(self):
         with self.assertRaises(WorkError):
             execution_references('## Execução\n- Plano: a\n- Plano: b\n')

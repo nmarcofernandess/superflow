@@ -50,9 +50,9 @@ def section(text, name):
 
 def execution_references(text):
     result = {}
-    keys = {'Plano': 'plan', 'Método': 'method', 'Registro': 'ledger'}
+    keys = {'Plano': 'plan', 'Método': 'method', 'Entrega': 'delivery', 'Registro': 'ledger'}
     for _, line in visible_lines(section(text, 'Execução')):
-        match = re.match(r'^- (Plano|Método|Registro):\s*(.*?)\s*$', line)
+        match = re.match(r'^- (Plano|Método|Entrega|Registro):\s*(.*?)\s*$', line)
         if not match:
             continue
         key, value = keys[match[1]], match[2].strip('`')
@@ -61,6 +61,8 @@ def execution_references(text):
         result[key] = value
     if result.get('method') not in {None, 'sdd', 'inline'}:
         raise WorkError('EXECUTION_METHOD: use sdd ou inline; não inferir o método.')
+    if result.get('delivery') not in {None, 'shipar', 'devolver', 'investigar'}:
+        raise WorkError('EXECUTION_DELIVERY: use shipar, devolver ou investigar; não inferir a entrega.')
     return result
 
 
