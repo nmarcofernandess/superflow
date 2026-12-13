@@ -92,6 +92,18 @@ class ModelTests(unittest.TestCase):
         child = next(r for r in snapshot["records"] if r["id"] != "base")
         self.assertEqual(child["parent_id"], "base")
 
+    def test_ticket_folders_stay_out_of_projection(self):
+        self.spec("base")
+        for folder in ("specs/base/tickets/ajuste-curto", "specs/tickets/avulso"):
+            directory = self.root / folder
+            directory.mkdir(parents=True)
+            (directory / "TICKET.md").write_text("SECRET_TICKET", encoding="utf-8")
+            (directory / "proof.html").write_text("SECRET_PROOF", encoding="utf-8")
+        snapshot = self.snapshot()
+        self.assertFalse(snapshot["diagnostics"])
+        self.assertEqual([r["id"] for r in snapshot["records"]], ["base"])
+        self.assertNotIn("SECRET_", json.dumps(snapshot))
+
     def test_projection_reads_only_status(self):
         directory = self.spec()
         for name in ("PRD.md", "SPEC.md", "plan.json", "progress.md", "private-notes.md"):

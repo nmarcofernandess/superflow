@@ -19,7 +19,9 @@ Separar três responsabilidades:
 
 Quando o combinado for levar material a uma IA de planejamento, a preparação termina em **pronto para enviar**, não em resolver toda a arquitetura ou escrever a SPEC profunda. Se a próxima etapa for descobrir o que falta, entregar um prompt de descoberta delimitado. Se faltar uma decisão, preparar recomendação, alternativas pertinentes e material didático. Se o operador já autorizou execução local, seguir até o limite autorizado; não impor handoff externo por rito.
 
-Uma pendência delimitada e decidida vai como [ticket](../../assets/playbooks/ticket.md): a orquestradora escreve o ticket no quadro do projeto e manda o link com a ordem "siga o ticket", nunca um passo avulso. Mudança entra primeiro no ticket. O ticket separa Definition of Done de Entrega, e o encaminhamento só fecha quando a Entrega foi cumprida.
+Uma pendência delimitada e decidida vai como [ticket](../../assets/playbooks/ticket.md): a orquestradora escreve o `TICKET.md` na pasta própria do ticket, publica e manda o caminho com a ordem "siga o ticket", nunca um passo avulso. Mudança entra primeiro no ticket. O ticket separa Definition of Done de Entrega, e o encaminhamento só fecha quando a Entrega foi cumprida e, se o aceite pede, o gesto foi mostrado ao dono.
+
+Cada unidade tem um executor do começo à Entrega; ele não divide um aceite em repasses. O encaminhamento leva só o que o repositório não sabe (objetivo, o que conta como pronto, decisão ainda não registrada) e aponta as fontes, sem copiar orientações, stack ou comandos do projeto. O retorno nomeia a entrega ou o ticket; PR e SHA são recibos.
 
 ## Fontes e identidade
 

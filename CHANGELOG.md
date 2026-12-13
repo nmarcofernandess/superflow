@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.22.0
+
+- O ticket ganha pasta própria: `specs/<spec dona>/tickets/<slug>/`, ou `specs/tickets/<slug>/` sem spec dona, com `TICKET.md` publicado sozinho antes da execução. O quadro do projeto passa a só apontar para a pasta, e a pasta fica fora do feed e do QG.
+- O ticket é uma entrega com um dono e aceite próprio: não vira plano de outra entrega, não reabre entrega fechada e substitui a minispec só quando o trabalho é pequeno e decidido.
+- Prova separada em Verificação (parte do pronto) e Gesto para o dono. O `proof.html` existe só quando há gesto a aceitar e abre com o aceite e a Entrega copiados no momento do proof. Entregue no destino, gesto mostrado e aceito são estados distintos.
+- Fechar, contrato de estado e orquestrar registram as mesmas regras: proof é o gesto mostrado ao dono, a mãe com minispecs organiza e não guarda plano de execução das filhas, um executor vai do começo à Entrega e o encaminhamento leva só o que o repositório não sabe.
+
 ## 0.21.0
 
 - Nova receita ticket para pendências delimitadas que precisam chegar ao fim sem pasta de spec. O ticket vive no quadro que o projeto declara, resume PRD, Analyst, status, plano e proof, e separa Critérios de aceite, Definition of Done e Entrega (`shipar`, `devolver` ou `investigar`). Quem orquestra manda o ticket, nunca um passo, e o resultado é sucesso com recibos ou falha com a menor decisão que destrava.
