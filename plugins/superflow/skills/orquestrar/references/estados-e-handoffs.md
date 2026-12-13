@@ -18,7 +18,7 @@ Não atribuir `done` de spec a partir deste JSON.
 | in_review | Em revisão | Entrega recebida, aguardando conferência de suficiência. |
 | ready_to_implement | Pronto para implementar | Escopo/plano suficientes, entradas e autorizações aplicáveis satisfeitas; implementação ainda não começou. |
 | in_progress | Em execução | Executor e unidade identificados, trabalho em andamento. |
-| done | Concluído | Resultado e validação conferidos; integração provada quando era parte da entrega. |
+| done | Concluído | Resultado e validação conferidos; integração provada quando era parte da entrega; gesto aceito pelo dono quando o aceite depende dele. |
 
 `stalledReason` é alerta transversal: causa + quem destrava, sem converter automaticamente para outro estado. Falha, silêncio ou base movida não significam produto quebrado nem abandono. Classificar o que falta observar.
 

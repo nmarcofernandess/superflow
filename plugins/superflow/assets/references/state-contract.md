@@ -27,7 +27,7 @@ O corpo Markdown guarda o retrato humano completo. A receita da skill `status` o
 
 `## Próximo trabalho` explica direção, autorização e condições relevantes, inclusive o que pode avançar enquanto outra parte espera. Não há campo `next` ou `waiting_for`. Quando existe plano ativo, ele é o único cursor das tasks: o status não repete sua lista nem precisa mudar a cada task concluída. Atualize o retrato quando mudar direção, autorização, espera relevante, relação, divisão de escopo ou handoff.
 
-Feed e QG padrão descobrem e leem exclusivamente arquivos chamados `status.md`. O modo `qg --scope` lê também a composição selecionada, conforme [scope-contract.md](scope-contract.md); estado factual permanece no status. Hierarquia é derivada do path entre specs registradas. Uma mãe concluída pode ter minispec aberta e aparecer como contexto dela. O QG oferece Em aberto, Concluídas, busca, famílias, relações e narrativa integral; relações podem abrir specs fora da visão atual.
+Feed e QG padrão descobrem e leem exclusivamente arquivos chamados `status.md`. O modo `qg --scope` lê também a composição selecionada, conforme [scope-contract.md](scope-contract.md); estado factual permanece no status. Hierarquia é derivada do path entre specs registradas. Uma mãe concluída pode ter minispec aberta e aparecer como contexto dela. Quando a mãe divide o trabalho em minispecs, ela organiza (promessa, roadmap, contexto comum e status) e não guarda SPEC nem PLAN de execução das filhas; o que ainda não tem dono fica no roadmap da mãe até virar minispec ou [ticket](../playbooks/ticket.md). A pasta de um ticket não tem `status.md` e por isso não entra no feed nem no QG. O QG oferece Em aberto, Concluídas, busca, famílias, relações e narrativa integral; relações podem abrir specs fora da visão atual.
 
 O fim das tasks/reviews muda a fase de autoria para fechamento, conforme
 [execution-contract](execution-contract.md#registro-do-fechamento-de-ci-e-integração).
@@ -45,7 +45,7 @@ tasks completas não comprovam CI elegível, integração ou deploy.
 
 Cada task contém exatamente cinco campos. Status aceita somente `pending | done`. Dependências são locais e acíclicas; uma task é concluída após conferir o aceite e suas predecessoras. `acceptance` inclui a QA da unidade. Provas permanecem nos mecanismos do projeto.
 
-Um plano está ativo quando existe e possui ao menos uma task `pending`. Para continuar no plano JSON legado selecionado, leia a orientação do status e escolha uma task pendente com predecessoras concluídas. Um plano totalmente concluído permanece registro da execução encerrada; novo trabalho exige decisão explícita de escopo e de como registrá-lo, sem reabertura silenciosa.
+Um plano está ativo quando existe e possui ao menos uma task `pending`. Para continuar no plano JSON legado selecionado, leia a orientação do status e escolha uma task pendente com predecessoras concluídas. Um plano totalmente concluído permanece registro da execução encerrada; novo trabalho exige decisão explícita de escopo e de como registrá-lo, sem reabertura silenciosa. O mesmo vale para uma entrega fechada: ela fica intacta, e o trabalho novo vai para a entrega aberta dona ou para uma nova.
 
 ## Fronteira do pacote da spec
 
