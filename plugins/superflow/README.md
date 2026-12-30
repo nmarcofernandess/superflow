@@ -62,7 +62,7 @@ playbooks.
 | [PRD](assets/templates/PRD.md) | Ao criar ou amadurecer PRD. |
 | [status](assets/templates/status.md) | Como exemplo de cadastro manual. New emite status programaticamente. |
 | [SPEC](assets/templates/SPEC.md) | Quando arquitetura precisa ficar explícita. |
-| [TICKET](assets/templates/TICKET.md) | Ao escrever o `TICKET.md` na pasta própria do ticket. |
+| [TICKET](assets/templates/TICKET.md) | Ao escrever um ticket, na pasta própria ou no quadro que o projeto declara. |
 | [plan legado](assets/templates/plan.json) | Pacotes antigos; novos planos usam writing-plans. |
 
 ## Uso da CLI

@@ -14,7 +14,7 @@ Defina entidades, interfaces, fonte canônica, draft/derivado, persistência, co
 
 ## Componentes e interação
 
-Quando houver UI material, escolha composição, primitive/feature, props/eventos, estados, gestos, acessibilidade, responsividade e copy decidida. “Usar patterns” não substitui esse fechamento. Sem UI, declare a não aplicabilidade sem inventar componentes.
+Quando houver UI material, escolha composição, primitive/feature, props/eventos, estados, gestos, acessibilidade, responsividade e copy decidida. Para cada peça da tela, diga qual componente canônico do projeto ela usa e se o que existe hoje já o usa corretamente; peça sem canônico aparece como nova. É recomendação para quem escreve e para quem revisa. “Usar patterns” não substitui esse fechamento. Sem UI, declare a não aplicabilidade sem inventar componentes.
 
 ## Anexos normativos
 

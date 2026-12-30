@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.23.0
+
+- O ticket mora num lugar só, o que as orientações do projeto declaram: um quadro, sem cópia no repositório, ou, sem declaração, a pasta própria de antes.
+- Pedido que já é a instrução inteira se faz direto, sem ticket.
+- Ticket que vira spec entrega os passos ao plano e guarda o link e os resultados que o dono confere, sem segunda lista de passos.
+- Passo é marcado quando termina, e fechar inclui reler o ticket inteiro e corrigir o que deixou de ser verdade.
+- O template da SPEC recomenda dizer, para cada peça da tela, o componente canônico e se o atual já o usa corretamente.
+
 ## 0.22.0
 
 - O ticket ganha pasta própria: `specs/<spec dona>/tickets/<slug>/`, ou `specs/tickets/<slug>/` sem spec dona, com `TICKET.md` publicado sozinho antes da execução. O quadro do projeto passa a só apontar para a pasta, e a pasta fica fora do feed e do QG.

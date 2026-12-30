@@ -1,6 +1,6 @@
 # Compor um encaminhamento completo
 
-Uma pendência delimitada que cabe numa sessão vai como ticket ([receita](../../../assets/playbooks/ticket.md)): o encaminhamento é o caminho da pasta do ticket e a ordem "siga o ticket", nunca um passo avulso. Os itens abaixo servem às unidades maiores e ao preenchimento do próprio ticket. Em qualquer caso, o texto leva só o que o repositório não sabe e aponta o resto.
+Uma pendência delimitada que cabe numa sessão vai como ticket ([receita](../../../assets/playbooks/ticket.md)): o encaminhamento é o endereço do ticket e a ordem "siga o ticket", nunca um passo avulso. Os itens abaixo servem às unidades maiores e ao preenchimento do próprio ticket. Em qualquer caso, o texto leva só o que o repositório não sabe e aponta o resto.
 
 Preencher esta estrutura com conteúdo real antes de mostrá-la como pronta. O modelo abaixo não é um prompt pronto. Remover os títulos que não se aplicam, sem omitir contexto necessário.
 

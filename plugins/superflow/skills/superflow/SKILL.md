@@ -13,7 +13,7 @@ Comece pela intenção e pelo `status.md` da entrega. Leia só a receita e os co
 - **Criar a spec e trabalhar na entrega:** PRD inicial honesto → Analyst vivo → Build/SPEC consolidada → PLAN nativo Superpowers → execução autorizada → revisão/provas/integração do projeto. A profundidade varia, não a autoridade de cada arquivo.
 - **Executar/retomar plano aprovado:** conferir estado, fontes e autorização e continuar do ledger/plano. Não repetir design por haver chat novo ou compactação.
 
-Uma correção avulsa delimitada fora de nova spec segue a receita ticket: o ticket tem pasta própria dentro da spec dona, com `TICKET.md` e `proof.html` só quando há gesto para o dono aceitar, e separa Definition of Done de Entrega. Não estimar antecipadamente a complexidade para pular análise necessária; também não lançar agentes, criar alternativas falsas ou exigir HTML para toda entrega.
+Uma correção avulsa delimitada fora de nova spec segue a [receita ticket](../../assets/playbooks/ticket.md); pedido que já é a instrução inteira se faz direto, sem ticket. O ticket mora onde o projeto declara; sem declaração, em pasta própria dentro da spec dona, com `TICKET.md` e `proof.html` só quando há gesto para o dono aceitar. Ele separa Definition of Done de Entrega. Não estimar antecipadamente a complexidade para pular análise necessária; também não lançar agentes, criar alternativas falsas ou exigir HTML para toda entrega.
 
 ## Autoridades
 
